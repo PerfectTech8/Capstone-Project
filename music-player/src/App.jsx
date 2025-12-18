@@ -1,18 +1,49 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+//import { useState } from 'react'
+//import reactLogo from './assets/react.svg'
+//import viteLogo from '/vite.svg'
 import './App.css'
+import React, { useState } from "react";
+import SearchBar from "./components/SearchBar";
+import TrackList from "./components/TrackList";
+import MusicPlayer from "./components/MusicPlayer";
+import { searchTracks } from "./api/deezerApi";
+
 
 function App() {
   // const [count, setCount] = useState(0)
 
+  const [tracks, setTracks] = useState([]);
+
+  const handleSearch = async (query) => {
+    const results = await searchTracks(query);
+    setTracks(results);
+  };
+
+
   return (
 
-    <div>
-    <h1 className="text-3xl font-bold text-blue-500">
-      Tailwind via Vite plugin works!
-    </h1>
+    <div className="max-w-3xl mx-auto p-4">
+      <h1 className="text-2xl font-bold text-center mb-4">Music Player</h1>
+      <SearchBar onSearch={handleSearch} />
+      <TrackList tracks={tracks} />
+      <MusicPlayer />
     </div>
+
+
+
+
+
+
+
+
+
+
+
+    // <div>
+    // <h1 className="text-3xl font-bold text-blue-500">
+    //   Tailwind via Vite plugin works!
+    // </h1>
+    // </div>
 
     
     // <>
