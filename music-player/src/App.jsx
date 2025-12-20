@@ -6,7 +6,8 @@ import React, { useState } from "react";
 import SearchBar from "./components/SearchBar";
 import TrackList from "./components/TrackList";
 import MusicPlayer from "./components/MusicPlayer";
-import { searchTracks } from "./api/deezerApi";
+//import { searchTracks } from "./api/deezerApi";
+import { searchTracks } from "./api/itunesApi";
 
 
 function App() {
@@ -23,7 +24,7 @@ function App() {
   return (
 
     <div className="max-w-3xl mx-auto p-4">
-      <h1 className="text-2xl font-bold text-center mb-4">Music Player</h1>
+      <h1 className="text-2xl font-bold text-center mb-4">🎵 Music Player</h1>
       <SearchBar onSearch={handleSearch} />
       <TrackList tracks={tracks} />
       <MusicPlayer />
