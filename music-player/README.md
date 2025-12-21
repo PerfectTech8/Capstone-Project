@@ -1,16 +1,64 @@
-# React + Vite
+🎵 Music App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive music application built with React and Vite, powered by the iTunes Search API. Users can search for songs, view track details, and play preview audio directly in the app.
 
-Currently, two official plugins are available:
+✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🔍 Search for music tracks using keywords (artist, song title, album, etc.)
 
-## React Compiler
+🎧 Play 30-second track previews
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+📃 Display track details (artwork, artist name, track title)
 
-## Expanding the ESLint configuration
+⚡ Fast development setup with Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🎨 Styled using modern CSS / Tailwind CSS
+
+
+🛠️ Tech Stack
+
+Frontend: React
+
+Build Tool: Vite
+
+API: iTunes Search API
+
+Styling: Tailwind CSS (or regular CSS)
+
+State Management: React Hooks (useState, useEffect)
+
+
+📂 Project Structure
+
+src/
+├── api/
+│ └── itunesApi.js        # API request logic
+├── components/
+│ ├── SearchBar.jsx       # Search input component
+│ ├── TrackList.jsx       # List of tracks
+│ ├── MusicPlayer.jsx     # Audio preview player
+| 
+|                         
+├── App.jsx               # Main app component
+├── main.jsx              # App entry point
+└── index.css             # Global styles
+
+
+🚀 Getting Started
+
+1️⃣ Clone the Repository
+git clone https://github.com/PerfectTech8/music-player.git
+cd music-player
+2️⃣ Install Dependencies
+npm install
+3️⃣ Run the Development Server
+npm run dev
+
+Open your browser and visit: 
+http://localhost:5173
+
+
+Author
+
+Charles Nnanta
+Frontend Developer
