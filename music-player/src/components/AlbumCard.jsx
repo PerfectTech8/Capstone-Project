@@ -1,6 +1,6 @@
-const AlbumCard = ({ album }) => {
+const AlbumCard = ({ album, className }) => {
   return (
-    <div className="border rounded p-2 text-center">
+    <div className={`border rounded p-2 text-center ${className}`}>
       <img
         src={album.artworkUrl100}
         alt={album.collectionName}

@@ -18,7 +18,7 @@ const SearchBar = ({ onSearch }) => {
         onChange={(e) => setQuery(e.target.value)}
         className="flex-1 p-2 border rounded-l-md focus:outline-none"
       />
-      <button type="submit" className="bg-blue-500 text-white px-4 rounded-r-md">
+      <button type="submit" className="bg-blue-500 text-white px-4 rounded-r-md hover:cursor-pointer hover:bg-red-500">
         Search
       </button>
     </form>
